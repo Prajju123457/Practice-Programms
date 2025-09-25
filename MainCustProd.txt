@@ -1,0 +1,32 @@
+class MainCustProd
+{
+public static void main(String[] args)
+{
+Customer c1 = new Customer(123,"Ramesh",9876543210L);
+Customer c2 = new Customer(124,"Rakesh",9876532110L);
+Product p1 = new Product(321,"Mobile",10000);
+Product p1 = new Product(322,"Laptop",200000);
+p1.prodInfo();
+p2.prodInfo();
+c1.custInfo();
+c2.custInfo();
+}
+}
+class Customer
+{
+int cid;
+String cname;
+long phone;
+Customer(int cid , String cname , long phone)
+{
+this.cid = cid;
+this.cname = cname;
+this.phone = phone;
+}
+void custInfo()
+{
+System.out.println("The id of the customer is "+cid);
+System.out.println("The name of the customer is "+cname);
+System.out.println("The phone number of the customer is "+phone);
+}
+}

@@ -1,0 +1,3407 @@
+class Address{
+public static void main(String[] args)
+{
+System.out.println("Current address: A Sector,YelahankaNewTown,Bengaluru");
+System.out.println("Permanent address Basaveshwara Nagara , Doddabelavangala, Doddaballapur taluk, Banglore rural district, Karnataka");
+}
+}class Arithmetic
+{
+public static void main(String [] args)
+{
+int a=8;
+int b=5;
+int sum = a + b;
+int diff = a - b;
+int prod =  a * b;
+int quotient = a / b;
+int remainder = a % b;
+System.out.println("a="+a);
+System.out.println("b="+b);
+System.out.println(a+" + " +b+ "=" +sum);
+System.out.println(a+" - " +b+ "=" +diff);
+System.out.println(a+" * " +b+ "=" +prod);
+System.out.println(a+" / " +b+ "="+quotient);
+System.out.println(a+" % " +b+ "="+remainder);
+}
+}import java.util.Scanner;
+class Armstrong1
+{
+public static void main(String[] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the number");
+int n = sc.nextInt();
+boolean res = isArmstrong(n);
+if(res)
+System.out.println(res+" is a Armstrong number");
+else
+System.out.println(res+" is not a Armstrong number");
+}
+static boolean isArmstrong(int x)
+{
+int ct = isCount(x);
+int sum = 0 , t = x;
+do{
+int d = x%10;
+sum = sum +getPow(d,ct);
+x = x/10;
+}while(x!=0);
+return sum == t;
+}
+static int isCount(int y)
+{
+int count = 0;
+do{
+count++;
+y = y/10;
+}while(y!=0);
+return count;
+}
+static int getPow(int n , int P)
+{
+int product = 1;
+while(P>0){
+
+product = product * n;
+P--;
+
+}
+return product;
+}
+
+}import java.util.Scanner;
+class Ascending{
+public static void main(String[] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the numbers");
+int n1  = sc.nextInt();
+int n2 = sc.nextInt();
+int n3 = sc.nextInt();
+if(n1<n2 && n1<n3 && n2<n3) 
+System.out.println(n1+","+n2+"," +n3+"");
+else if(n1<n2 && n1<n3 && n3<n2) 
+System.out.println(n1+","+n3+"," +n2+"");
+else if(n2<n1 && n2<n3 && n1<n3)
+System.out.println(n2+","+n1+","+n3+"");
+else if(n2<n1 && n2<n3 && n3<n1)
+System.out.println(n2+","+n3+","+n1+"");
+else if((n3<n1 && n3<n2) && (n2<n1)) 
+System.out.println(n3+","+n2+ ","+n1+"");
+else if((n3<n1 && n3<n2) && (n1<n2))
+System.out.println(n3+","+n1+ ","+n2+"");
+else if (n1==n2 || n1==n3 || n2 == n3 || n2 == n1 || n3 == n1 || n3 == n2)
+System.out.println("Enter different numbers");
+else
+System.out.println("");
+}
+
+}class Assignment1{
+public static void main(String [] args)
+{
+//int age = 25;
+
+//System.out.println(age);//
+//int number = 19;
+//System.out.println("The value of a number is"+number);
+//int a = 23;
+//int b = 20;
+//int sum = a +b;
+//System.out.println("The sum of a and b  is"+sum);
+//int width,length,area;
+//width = 45;
+//length = 76;
+//area = width*length;
+//System.out.println("The area is"+area);
+double r = 8.9;
+double pi = 3.14;
+double area = pi* r * r;
+System.out.println("The area of circle is"+area);
+
+}
+}import java.util.Scanner;
+class Bigfour
+{
+public static void main(String [] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the four numbers");
+int a=sc.nextInt();
+int b=sc.nextInt();
+int c=sc.nextInt();
+int d=sc.nextInt();
+if(a>b && a>c && a>d)
+System.out.println(a+" is greatest");
+else if(b>c && b>d )
+System.out.println(b+"is greatest");
+else if(c>d)
+System.out.println(c+"is greatest");
+else
+System.out.println(d+"is greatest");
+}
+}
+
+
+class Biggest
+{
+public static void main(String [] args)
+{
+biggest(10,20,30);
+biggest(23,43,2);
+biggest(143,234,11);
+biggest(1,54,2);
+}
+
+static void biggest(int x , int y , int z)
+{
+if(x>y && x>z)
+{
+System.out.println(x+ " is biggest");
+}
+else if(y>z)
+{
+System.out.println(y+" is biggest");
+}
+else
+{
+System.out.println(z+"is biggest");
+}
+}
+}import java.util.Scanner;
+class Bigthree
+{
+public static void main(String [] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the three numbers");
+int a=sc.nextInt();
+int b=sc.nextInt();
+int c=sc.nextInt();
+if(a>b && a>c)
+System.out.println(a+" is greatest");
+else if(b>c)
+System.out.println(b+"is greatest");
+else
+System.out.println(c+"is greatest");
+}
+}
+
+
+class BinaryToDecimal
+{
+public static void binaryToDecimal(long n)
+{
+int count = 0;
+long dec = 0;
+while(n>0)
+{
+long rem = n%10;
+dec = dec+rem*pow(2,count);
+n = n/10;
+count++;
+}
+System.out.println(dec);
+}
+
+public static int pow(int n , int p)
+{
+int pow = 1;
+while(p>0)
+{
+pow = pow*n;
+p--;
+}
+return pow;
+}
+
+public static void main(String[] args)
+{
+binaryToDecimal(1111);
+
+}
+}import java.util.Scanner;
+class BinaryToDecimal
+{
+public static void main(String[] args)
+{
+System.out.println("Enter the number");
+binaryToDecimal();
+}
+
+static void binaryToDecimal()
+{
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+
+String bin = "";
+while(n != 0)
+{
+int rem = n%2;
+bin = rem + bin;
+n/=2;
+}
+System.out.println(bin);
+
+}
+}class BMI
+{
+public static void main(String [] args)
+{
+double BMI, height,weight;
+height = 2;
+weight = 60;
+BMI = weight/(height*height);
+System.out.println("BMI of the person is "+BMI);
+}
+}class BookDetails
+{
+String bname;
+double price;
+int pages;
+}
+class Book
+{
+public static void main(String[] args)
+{
+BookDetails b1 = new BookDetails();
+b1.bname = "Freedom";
+b1.price = 30.34;
+b1.pages = 140;
+BookDetails b2 = new BookDetails();
+b2.bname = "classmate";
+b2.price = 60.02;
+b2.pages = 200;
+BookDetails b3 = new BookDetails();
+b3.bname = "Truenote";
+b3.price = 30.21;
+b3.pages = 150;
+System.out.println("Freedom book info");
+System.out.println(b1.bname+","+b1.price+","+b1.pages);
+System.out.println();
+System.out.println("classmate book info");
+System.out.println(b2.bname+","+b2.price+","+b2.pages);
+System.out.println();
+System.out.println("Truenote book info");
+System.out.println(b3.bname+","+b3.price+","+b3.pages);
+
+
+}
+}class Bookinfo
+{
+String brand;
+double price;
+double pages;
+String type;
+void bookInfo()
+{
+System.out.println("The book Details");
+System.out.println("The brand of the book is"+brand);
+System.out.println("The price of the book is"+price);
+System.out.println("The pages of the book is"+pages);
+System.out.println("The type of the book is"+type);
+System.out.println("-----------------------");
+}
+}
+class Book1
+{
+public static void main(String[] args)
+{
+Bookinfo b1 = new Bookinfo();
+b1.brand = "Aruns";
+b1.price = 25;
+b1.pages = 140;
+b1.type = "Ruled";
+Bookinfo b2 = new Bookinfo();
+b2.brand = "Sapna";
+b2.price = 30;
+b2.pages = 180;
+b2.type = "UnRuled";
+Bookinfo b3 = new Bookinfo();
+b3.brand = "Classmate";
+b3.price = 90;
+b3.pages = 370;
+b3.type = "Ruled";
+b1.bookInfo();
+b2.bookInfo();
+b3.bookInfo();
+}
+}
+class Calculator{
+public static void main(String[] args)
+{
+addition(10,20);
+subtraction(20,10);
+multiplication(50,2);
+division(6,2);
+}
+public static void addition(int a , int b)
+{
+int add;
+add = a +b;
+System.out.println("Addition of " +a+ " and " +b+ " is " +add);
+}
+public static void subtraction(int a, int b )
+{
+int sub;
+sub = a-b;
+System.out.println("Subtraction of " +a+ " and " +b+ " is "+sub);
+}
+public static void multiplication(int a , int b)
+{
+int product;
+product = a*b;
+System.out.println("Multiplication  of " +a+ " and " +b+ " is "+product);
+}
+public static void division(int a , int b)
+{
+int quotient;
+quotient = a/b;
+System.out.println("Quotient of " +a+ " and " +b+ " is "+quotient);
+}
+}
+class Carinfo
+{
+String bname;
+int price;
+String color;
+int capacity;
+void carInfo()
+{
+System.out.println("Here is the car details");
+System.out.println("The brand of the car is "+bname);
+System.out.println("The price of the car is "+price);
+System.out.println("The color of the car is "+color);
+System.out.println("The capacity of the car is "+capacity);
+System.out.println("----------------------");
+}
+}
+class Car
+{
+public static void main(String[] args)
+{
+Carinfo c1 = new Carinfo();
+c1.bname = "Ford";
+c1.price = 123456;
+c1.color = "White";
+c1.capacity = 2;
+Carinfo c2 = new Carinfo();
+c2.bname = "Lord Omni";
+c2.price = 500000;
+c2.color = "White";
+c2.capacity = 7;
+Carinfo c3 = new Carinfo();
+c3.bname = "Eeco";
+c3.price = 600000;
+c3.color = "Grey";
+c3.capacity = 7;
+c1.carInfo();
+c2.carInfo();
+c3.carInfo();
+}
+}import java.util.Scanner;
+class CAscending{
+public static void main(String[]args){
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter three numbers");
+int a = sc.nextInt();
+int b = sc.nextInt();
+int c = sc.nextInt();
+int max = (a>b && a>c)?a:(b>c)?b:c;
+int min = (a<b && a<c)?a:(b<c)?b:c;
+int mid = (a+b+c)-(max+min);
+System.out.println("Asc:"+min+","+mid+","+max);
+System.out.println("Des:"+max+","+mid+","+min);
+}}class Casting
+{
+public static void main(String [] args)
+{
+byte a = 23;
+short b = a;
+int c = b;
+long d = c;
+float e = d;
+double f = e;
+System.out.println(a+","+b+","+c+","+d+","+e+","+f);
+}
+}import java.util.Scanner;
+class Cequal{
+public static void main(String[] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter two numbers");
+int a = sc.nextInt();
+int b = sc.nextInt();
+String rs = (a == b)?"equal":"Not equal";
+System.out.println("Numbers are "+rs);
+}}import java.util.Scanner;
+class CheckPrime
+{
+static boolean isPrime(int n)
+{
+int factor = 0;
+for(int i= 1; i<=n;i++)
+{
+if(n%i==0)
+{
+factor++;
+}
+}
+return(factor ==2)?true :false;
+}
+public static void main(String [] args){
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the number");
+int n = sc.nextInt();
+boolean result = isPrime(n);
+System.out.println("Given number" +n+ "is Prime:" +result);
+}
+}
+
+
+class Circle
+{
+public static void main(String [] args)
+{
+double r=4.8;
+float pi = 3.14f;
+double area = pi*r*r ;
+double circumference = 2*pi*r;
+System.out.println("area of a circle is "+area);
+System.out.println("circumference of a circle is "+circumference);
+}
+}class Circle1
+{
+public static void main(String[] args)
+{
+double radius = 5.6;
+double area,circumference;
+area = 3.14*radius*radius;
+circumference = 2*3.14*radius;
+System.out.println(radius+ " radius of the circle area is" +area+ " and circumference is "+circumference);
+}
+}import java.util.Scanner;
+class Circle2
+{
+public static void main(String [] args)
+{
+System.out.println("Enter the radius");
+Scanner kb = new Scanner(System.in);
+double radius = kb.nextDouble();
+double area = 3.143*radius*radius;
+double circumference = 2*3.143*radius;
+System.out.println("Area of the circle is"+area);
+System.out.println("Circumference of the circle is "+circumference);
+
+
+}
+
+}import java.util.Scanner;
+class Circle
+{
+  public static double areaOfCircle(double r)
+   {
+     double area = 3.14*r*r; 
+	return area;
+   }
+public static void main(String [] args)
+{
+Scanner sc =new Scanner(System.in);
+double area = 0;
+for(int i=1;i<=3;i++)
+{
+System.out.println("Enter the radius");
+double r = sc.nextDouble();
+area = area + areaOfCircle(r);
+}
+System.out.println("Area of the circle is" +(area/3));
+}
+}class Circleinfo
+{
+double r;
+double pi = 3.14;
+void circleInfo()
+{
+System.out.println("The radius of the circle is"+r);
+double area = pi*r*r;
+System.out.println("The area of the circle is"+area);
+double circumference = 2*pi*r;
+System.out.println("The circumference of the circle is"+circumference);
+System.out.println("------------------------------");
+}
+}
+class Circle4
+{
+public static void main(String[] args)
+{
+Circleinfo c1 = new Circleinfo();
+c1.r = 5.6;
+Circleinfo c2 = new Circleinfo();
+c2.r=5;
+Circleinfo c3 = new Circleinfo();
+c3.r=10;
+c1.circleinfo();
+c2.circleinfo();
+c3.circleinfo();
+}
+}class CmdLineDemo
+{
+	public static void main(String [] args)
+{
+for(int i=0;i<=args.length-1;i++)
+{
+System.out.println(args[i]);
+}
+}}import java.util.Scanner;
+class CommonDivisors
+{
+public static void main(String []ar)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the number");
+int n = sc.nextInt();
+int m = sc.nextInt();
+for(int i = 1 ; i<=n;i++)
+{
+if((n%i == 0) && (m%i == 0))
+{
+System.out.println(i);
+}
+}
+
+}
+}class Converter{
+public static void main(String [] args)
+{
+double fah,cel;
+double C,F;
+fah = 130;
+cel = 40;
+C = (fah-32)*5/9;
+F= (cel*9/5)+32;
+System.out.println("Celsius to fahrenheit is"+F);
+System.out.println("fahrenheit to Celsius is"+C);
+
+}}import java.util.Scanner;
+class Cube
+{
+static void Cube(int n)
+{
+int x;
+for(int i=1;i<=n;i++)
+{
+ x = i*i*i;
+
+System.out.println(i+"^" +3+ "=" +x);
+}}
+public static void main(String[] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the number");
+int n = sc.nextInt();
+Cube(n);
+}
+}import java.util.Scanner;
+class Date
+{
+public static void main(String []args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the date DD-MM-YYYY");
+int D = sc.nextInt();
+int M = sc.nextInt();
+int Y = sc.nextInt();
+if(D > 0 && D<=31 && (M==01 || M == 03 || M == 05 || M == 07 || M == 8 || M == 10 || M == 12))
+System.out.println(D+"-"+M+"-"+Y+"Date is valid");
+else if (D > 0 && D<31 && (M == 04 || M == 06 || M == 9 || M == 11))
+System.out.println("Date is valid");
+else if (Y%4==0 && Y%100 !=0 || Y%400==0)
+
+System.out.println("Date is valid");
+else
+System.out.println("Date is invalid");
+}
+}import java.util.Scanner;
+class Date1
+{
+public static void main(String []args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the date DD-MM-YYYY");
+int D = sc.nextInt();
+int M = sc.nextInt();
+int Y = sc.nextInt();
+if(D<1 || D>31 || M<1 || M>12 || Y<1)
+System.out.println("Invalid Date");
+else if((M==4 || M == 6 || M ==9 || M==12 || Y<1)
+System.out.println("Invalid");
+else if(M == 2 && D > 29)
+System.out.println("Invalid");
+else if(!(Y%4 == 0 && Y%100! = 0 || Y %400 == 0) && M==2 && D>28)
+System.out.println("Invalid");
+else 
+System.out.println(D+"-"+M+"-"+y+" is valid");
+}
+}import java.util.Scanner;
+class DecimalToHexaDecimal
+{
+public static void main(String[] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the number");
+hexaDecimalToDecimal(sc.nextInt());
+
+
+}
+static void hexaDecimalToDecimal(int n)
+{
+String hexa = "";
+
+while(n != 0)
+{
+int rem = n%16;
+switch(rem)
+{
+case 10 : hexa = 'A' + hexa;
+break;
+case 11 : hexa = 'B' + hexa;
+break;
+case 12 : hexa = 'C' + hexa;
+break;
+case 13 : hexa = 'D' + hexa;
+break;
+case 14 : hexa = 'E' + hexa;
+break;
+case 15 : hexa = 'F' + hexa;
+break;
+default : hexa = rem + hexa;
+}
+n = n/16;
+}
+System.out.println(hexa);
+}
+}import java.util.Scanner;
+class DecimalToOctal
+{
+public static void main(String[] args)
+  {
+	Scanner sc = new Scanner(System.in);
+        System.out.println("Enter the number");
+	decimalToOctal(sc.nextInt());
+  }
+public static void decimalToOctal(int n)
+  {
+      String oct = "";
+	while(n != 0)
+	{
+	int rem = n%8;
+	oct = rem + oct;
+	n = n/8;
+}
+System.out.println(oct);
+	
+  }
+}import java.util.Scanner;
+class Diffbetween
+{
+	public static void main(String[] ar)
+{
+Scanner sc = new Scanner(System.in) ;
+System.out.println("Enter the number");
+int n = sc.nextInt();
+int max = -9 , min = 9;
+do{
+int d = n%10;
+if(d>max)
+max = d;
+if(d<min) 
+min = d;
+n = n/10;
+}while(n!=0);
+System.out.println((max-min)+"Differnce is") ;
+}
+}import java.util.Scanner;
+class Disserium{
+public static void main(String[] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the number");
+int n = sc.nextInt();
+boolean res = isDisserium(n);
+if(res)
+System.out.println(n+" is a Disserium");
+else
+System.out.println(n+"is not a disserium");
+}
+
+static boolean isDisserium(int x)
+{
+int count = countDigits(x);
+int sum = 0,t = x;
+do{
+int d = x%10;
+sum = sum + getPow(d , count);
+count--;
+x = x/10;
+}while(x!=0);
+return (sum == t);
+}
+
+static int countDigits(int y)
+{
+int count = 0;
+do{
+count++;
+y = y/10;
+}while(y!=0);
+return count;
+}
+static int getPow(int c , int p)
+{
+int prod=1;
+while(p>0)
+{
+prod = prod *c;
+p--;
+}
+return prod;
+}
+}import java.util.Scanner;
+class Distinct
+{
+public static void main(String [] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the integers");
+int a=sc.nextInt();
+int b=sc.nextInt();
+int c=sc.nextInt();
+if(a!=b && a!=c)
+System.out.println("distinct");
+else
+System.out.println("Same");
+}
+}
+import java.util.Scanner;
+class Divisors
+{
+public static void main(String[] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the values of l,r and k");
+int l = sc.nextInt();
+int r = sc.nextInt();
+int k = sc.nextInt();
+if(l%r == 0)
+{
+count++;
+}
+}import java.util.Scanner;
+
+class DecimalToHexadecimal {
+    public static void main(String[] args) {
+        System.out.println("Enter the decimal number:");
+        getDecimalToHex();
+    }
+
+    static void getDecimalToHex() {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt(); // Decimal input
+        String hex = "";
+
+        while (n != 0) {
+            int rem = n % 16;
+            if (rem < 10)
+                hex = rem + hex;
+            else
+                hex = (char)(rem - 10 + 'A') + hex;
+            n = n / 16;
+        }
+
+        System.out.println("Hexadecimal: " + hex);
+    }
+}
+class EducationalInstitutionAddress
+{
+public static void main(String[] args)
+{
+System.out.println("College Name:SJCIT");
+System.out.println("Address:Bb Road , Chickballapur,Pincode-562101,Karnataka");
+}}
+import java.util.Scanner;
+class EO{
+public static void main (String[] args)
+{
+Scanner sc=new Scanner(System.in);
+System.out.println("Enter the number");
+int n =sc.nextInt();
+String st[]={"Even","Odd"};
+System.out.println("The number is "+st[n%2]);
+}
+}import java.util.Scanner;
+class EvenOdd
+{
+public static void main(String[] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the number");
+int n = sc.nextInt();
+if(n/2*2==n)
+System.out.println("The number is even");
+else
+System.out.println("The number is odd");
+}
+}class MEx
+{
+ void display(double x)
+{
+System.out.println("X value is "+x);
+}
+ void execute(byte num)
+{
+System.out.println("num is "+num);
+}
+}
+
+class Ex
+{
+public static void main(String[] args)
+{
+MEx m = new MEx();
+m.display(3943543.32455);
+m.display(40.3434f);
+m.display(34567l);
+m.display(324567);
+short x = 234;
+m.display(x);
+byte y = 23;
+m.display(y);
+m.display('A');
+
+
+byte a = 23;
+m.execute(a);
+short b = 234 ; 
+m.execute((byte)b);
+m.execute((byte)304);
+m.execute((byte)12345);
+m.execute((byte)1223.32f);
+m.execute((byte)123456.98765);
+m.execute((byte)'A');
+
+}
+
+}import java.util.Scanner;
+class Experience
+{
+public static void main(String[] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the years of experience and skill of a employee");
+int exp = sc.nextInt();
+String skill = sc.next();
+if(exp > 2 && skill.equalsIgnoreCase("Python") || skill.equalsIgnoreCase("Java"))
+System.out.println("eligible to attend the interview");
+else
+System.out.println("Not eligible to attend the interview");
+}
+}import java.util.Scanner;
+
+class Flipkart {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        FlipkartDetails fd = new FlipkartDetails("Prajwal", "Prajju!@@");
+
+        System.out.println("Your order has been selected");
+        int paymentChoice;
+
+        do {
+            System.out.println("\nProceed with the details:");
+            System.out.println("1 for UPI");
+            System.out.println("2 for Card");
+            System.out.println("3 for Cash on Delivery");
+            System.out.println("4 for Exit");
+            System.out.print("Enter your payment choice: ");
+            paymentChoice = sc.nextInt();
+
+            switch (paymentChoice) {
+                case 1:
+                    System.out.println("\nThanks for selecting UPI Payment");
+                    System.out.println("----------------------");
+                    System.out.print("Enter your UPI PIN: ");
+                    long upiPin = sc.nextLong();
+                    fd.payment(upiPin);
+                    break;
+                case 2:
+                    System.out.println("\nThanks for selecting Card Payment");
+                    System.out.println("-------------------------");
+                    System.out.print("Enter your card number: ");
+                    String card = sc.next();  
+                    fd.payment(card);
+                    break;
+                case 3:
+                    System.out.println("\nThanks for selecting Cash on Delivery");
+                    System.out.println("--------------------");
+                    System.out.print("Enter the cash amount received: ");
+                    int amount = sc.nextInt();
+                    fd.payment(amount);
+                    break;
+                case 4:
+                   return;
+                default:
+                    System.out.println("Invalid choice. Try again.");
+            }
+
+        } while (paymentChoice != 4);
+
+        sc.close();
+    }
+}
+
+class FlipkartDetails {
+    Scanner sc = new Scanner(System.in);
+    String username;
+    String password;
+
+    FlipkartDetails(String username, String password) {
+        this.username = username;
+        this.password = password;
+    }
+    void payment(long id) {
+        System.out.println("UPI PIN verified: " + id);
+        System.out.println("Payment successful via UPI");
+    }
+    void payment(String card) {
+        System.out.println("Card number received: " + card);
+        System.out.println("Card Transaction successful");
+        System.out.println("Thank you");
+    }
+    void payment(int amnt) {
+        System.out.println("Amount received: " + amnt);
+        System.out.println("Cash payment successful. Thank you!");
+    }
+}
+import java.util.Scanner;
+class Gcd{
+public static void main(String[] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("enter two numbers");
+int n =sc.nextInt();
+int m =sc.nextInt();
+int result = getGcd(n,m);
+System.out.println(result);
+} 
+public static int getGcd(int n , int m)
+{
+int i;
+for(i = 1 ; i<=n && i<= m ; i++)
+{
+int fact=0;
+if((n%i==0)&&(m%i==0))
+{
+System.out.println(i);
+}
+
+}
+return i;
+}
+
+
+
+}
+import java.util.Scanner;
+class GCD
+{
+public static void main(String[] args)
+{
+Scanner sc =new Scanner(System.in) ;
+System.out.println("Enter the number");
+int n = sc.nextInt();
+int m = sc.nextInt();
+int result = getdivisors(n,m);
+int GCD = getGCD(n,m);
+
+
+}
+
+static int getdivisors(int p , int q)
+{
+int bigd = -9;
+int i;
+
+
+for(i = 1;i<=p && i<=q;i++)
+{
+
+if(p%i==0 && q%i==0)
+{
+System.out.println(i);
+
+}
+
+
+}
+
+return i;
+}
+static int getGCD(int a , int b)
+{
+int bigd = -9;
+int i = 1 ;
+while( i>0)
+{
+if(i>bigd)
+bigd = i;
+}
+return bigd;
+}
+}import java.util.Scanner;
+class Grade{
+public static void main(String [] args) {
+int s1,s2,s3,s4;
+Scanner sc = new Scanner(System.in);
+	System.out.println("Enter the 4 subject marks");
+s1 = sc.nextInt();
+s2 = sc.nextInt();
+s3 = sc.nextInt();
+s4 = sc.nextInt();
+
+if((s1<0 || s1>100) || (s2<0 || s2>100) || (s3<0 || s3>100) || (s4<0 || s4>100))
+System.out.println("Enter marks between 1 to 100");
+else if(( s1>=0 && s1 <=35) || (s2>=0 && s2 <= 35 ) || (s3>=0 && s3 <= 35)  || (s4>=0 || s4 <= 35))
+System.out.println("Fail");
+else if((s1 > 35 || s1 <= 40) || (s2 > 35  || s2 <= 40) || (s3 > 35 || s3 <= 40) || (s4 > 35  || s4 <= 40))
+System.out.println("Just pass");
+else if((s1 > 40 || s1 <= 60) || (s2 > 40  || s2 <= 60) || (s3 > 40 || s3 <= 60) || (s4 > 40  || s4 <= 60))
+System.out.println("Second class");
+else if((s1 > 60 || s1 < 90) || (s2 > 60 || s2 < 90) || (s3 > 60 || s3 < 90) || (s4 > 60  || s4 < 90))
+System.out.println("First class");
+else if((s1>=90 || s1<=100) || (s2 >= 90 || s2<=100) || (s3>=90 || s3<=100) || (s4>=90 || s4<=100))
+System.out.println("Distinction");
+
+}
+}import java.util.Scanner;
+class Grade1{
+public static void main(String[] args){
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter 4 subject marks");
+int m1 = sc.nextInt();
+int m2 = sc.nextInt();
+int m3 = sc.nextInt();
+int m4 = sc.nextInt();
+if((m1<0 && m1>100) || (m2<0 && m2>100) || (m3<0 && m3>100) || (m4<0 && m4>100))
+System.out.println("Enter the valid marks");
+else if((m1 > 89 && m1<=100) && (m2 > 89 && m2<=100) && (m3 > 89 && m3<=100) && (m4 > 89 && m4<=100))
+System.out.println("distinction");
+else if((m1 > 59 && m1 < 90) && (m2 > 59 && m2 < 90) && (m3 > 59 && m3 < 90) && (m4 > 59 && m4 < 90))
+System.out.println("First class");
+else if((m1 > 39 && m1 < 60) && (m2 > 39 && m2 < 60) && (m3 > 39 && m3 < 60) && (m4 > 39 && m4 < 60))
+System.out.println("Second class");
+else if((m1 > 34 && m1 < 40) && (m2 > 34 && m2 < 40) && (m3 > 34 && m3 < 40) && (m4 > 34 && m4 < 40))
+System.out.println("Just pass");
+else
+System.out.println("Fail");
+}}import java.util.Scanner;
+class Grade2{
+public static void main(String[] args){
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the marks:");
+int s1 = sc.nextInt();
+int s2 = sc.nextInt();
+int s3 = sc.nextInt();
+int s4 = sc.nextInt();
+if(s1<0 || s1>100 || s2<0 || s2>100 || s3<0 || s3>100 || s4<0 || s4>100)
+System.out.println("Enter valid marks");
+else if(s1>90 && s2>90 && s3>90 && s4>90)
+System.out.println("Distinction");
+else if(s1>60 && s2>60 && s3>60 && s4>60)
+System.out.println("First grade");
+else if(s1>40 && s2>40 && s3>40 && s4>40)
+System.out.println("Second Grade");
+else if(s1>35 && s2>35 && s3>35 && s4>35)
+System.out.println("Just pass");
+else
+System.out.println("Fail");
+}
+}import java.util.Scanner;
+class HexaDecimalToDecimal
+{
+  public static void main(String[] args)
+  {
+    Scanner sc = new Scanner(System.in);
+    System.out.println("Enter the number");
+    hexaDecimalToDecimal(sc.nextInt());
+  }
+  public static void hexaDecimalToDecimal(int n)
+  {
+     int count = 0;
+     int dec=0;
+     while(n !=0)
+     {
+       int rem = n%10;
+        switch(rem)
+	{
+	 case 'A' : dec = dec+rem*getPow(16,count++);
+			break;
+	 case 'B' : dec = dec+rem*getPow(16,count++);
+			break;
+	
+        }
+     }
+  }
+}import java.util.Scanner;
+class HexadecimaltoDecimal1
+{
+public static void main(String[] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the number");
+hexaToDecimal();
+}
+
+static void hexaToDecimal()
+{
+Scanner sc = new Scanner(System.in);
+String hex = sc.next().toUpperCase();
+int decimal = 0;
+int power = 0;
+for(int i = hex.length()-1; i>=0 ; i--)
+{
+char ch = hex.charAt(i);
+int value = 0;
+
+if(ch>='0' && ch<='9')
+{
+value = ch-'0';
+}
+else if(ch == 'A') 
+value = 10;
+else if(ch == 'B') 
+value = 11;
+else if(ch == 'C') 
+value = 12;
+else if(ch == 'D') 
+value = 13;
+else if(ch == 'E') 
+value = 14;
+else if(ch == 'F') 
+value = 15;
+else
+{
+System.out.println("Invalid hexadecimal digit"+ch);
+return;
+}
+decimal = decimal+value*getPow(16,power++);
+}
+System.out.println(decimal);
+}
+static int getPow(int b , int e)
+{
+int result = 1;
+for(int i = 1 ; i<=e ; i++)
+{
+result = result*b;
+}
+return result;
+}
+}
+class Person
+{
+String name;
+int age;
+void personInfo()
+{
+System.out.println("name is"+name);
+System.out.println("age is"+age);
+}
+void sleep()
+{
+System.out.println("Sleeping");
+}
+void eat(){
+System.out.println("Eating....");
+}
+
+}
+
+class Student extends Person
+{
+int sid;
+double percentage;
+
+void studInfo()
+{
+//System.out.println(name);
+//System.out.println(age);
+System.out.println("Id is"+sid);
+System.out.println("Per is"+percentage);
+}
+}
+class Inheritance
+{
+public static void main(String[] ar)
+{
+Student s1 = new Student();
+System.out.println(s1.name);
+System.out.println(s1.age);
+System.out.println(s1.sid);
+System.out.println(s1.percentage);
+s1.sleep();
+s1.eat();
+s1.studInfo();
+}
+
+}class Furniture
+{
+int a = 20;
+int b = 40;
+void getFur()
+{
+System.out.println("Furniture object created");
+}
+}
+
+class Chair extends Furniture
+{
+int x = 35;
+int y = 45;
+void getChair()
+{
+System.out.println("Chair is a type of Furniture");
+}
+}
+class IsA
+{
+public static void main(String [] arhs)
+{
+Chair c1 = new Chair();
+System.out.println(c1.x);
+System.out.println(c1.y);
+System.out.println(c1.a);
+System.out.println(c1.b);
+c1.getChair();
+c1.getFur();
+}
+
+}import java.util.Scanner;
+class IsPrime
+{
+static boolean isPrime(int n)
+{
+for(int i=2;i<=n/2;i++)
+{
+if(n % i==0)
+{
+return false;
+}
+}
+return true;
+}
+public static void main(String[] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the number");
+int n = sc.nextInt();				//n=12
+for(int i = 2 ; i<=n;i++)			//i=11 && n-i = 1
+{
+if ((i != 1) && (n-i !=1))
+{
+if(isPrime(i) && isPrime(n-i))
+{
+System.out.println(n+"="+i+ "+" +(n-i)) ;
+}
+
+}
+}
+}
+}import java.util.Scanner;
+class Leapyr{
+public static void main(String [] args)
+{
+System.out.println("Enter the year");
+Scanner sc = new Scanner(System.in);
+int yr = sc.nextInt();
+if(yr%4==0 && yr%100 !=0 || yr%400==0)
+System.out.println(yr+" is a leap year");
+else
+System.out.println(yr+"is a not leap year");
+}
+}
+
+
+
+class Employee
+{
+ int id;
+ String name;
+ double salary;
+
+   Employee(int id , String name, double salary)
+   {
+    this.id = id;
+    this.name = name;
+    this.salary = salary;
+   }
+   Employee(int id , double salary, String name)
+   {
+    this.id = id;
+    this.name = name;
+    this.salary = salary;
+   }
+   Employee(String name, int id, double salary)
+   {
+    this.id = id;
+    this.name = name;
+    this.salary = salary;
+   }
+   Employee(double salary , String name , int id)
+   {
+    this.id = id;
+    this.name = name;
+    this.salary = salary;
+   }
+      Employee(double salary , int id , String name)
+   {
+    this.id = id;
+    this.name = name;
+    this.salary = salary;
+   }
+      Employee(double salary , String name , int id)
+   {
+    this.id = id;
+    this.name = name;
+    this.salary = salary;
+   }
+      Employee(String name , double salary , int id)
+   {
+    this.id = id;
+    this.name = name;
+    this.salary = salary;
+   }
+      Employee()
+   {
+       }
+
+void employeeInfo()
+{
+System.out.println("id is"+id);
+System.out.println("Name is"+name);
+System.out.println("salary is"+salary);
+}
+}
+
+
+class MainEmployee
+{
+public static void main(String[] args)
+{
+Employee e1 = new Employee(1 , "Prajju" , 1234);
+e1.employeeInfo();
+
+Employee e2 = new Employee(2 , 234567,"Prajwal");
+Employee e3 = new Employee()
+}
+}class MainArithmetic
+{
+public static void main(String[] args) 
+{
+Arithmetic art = new Arithmetic();
+art.v1 = 7;
+art.v2 = 3;
+System.out.println("Sum is"+art.add());
+System.out.println("Difference is"+art.sub());
+System.out.println("Product is"+art.prod());
+System.out.println("Quotient is"+art.div());
+System.out.println("Remainder is"+art.rem());
+}
+}
+class Arithmetic
+{
+int v1,v2;
+int add()
+{
+int sum = v1+v2;
+return sum;
+}
+int sub()
+{
+int diff = v1-v2;
+return diff;
+}
+int prod()
+{
+int product = v1*v2;
+return product;
+}
+int div()
+{
+int quotient = v1/v2;
+return quotient;
+}
+int rem()
+{
+int remainder = v1%v2;
+return remainder;
+}
+
+}class Calculator
+{
+  int v1;
+  int v2;
+
+  Calculator(int v1 , int v2)
+  {
+    this.v1 = v1;
+    this.v2 = v2;
+  }
+
+   void add()
+   {
+	System.out.println(v1+v2);
+   }
+void sub()
+{
+System.out.println(v1-v2);
+}
+void prod()
+{
+System.out.println(v1*v2);
+}
+void quot()
+{
+System.out.println(v1/v2);
+}
+void rem()
+{
+System.out.println(v1%v2);
+}
+}
+class MainCalculator
+{
+public static void main(String [] ar)
+{
+Calculator c1 = new Calculator(20,10);
+c1.add();
+c1.sub();
+c1.prod();
+c1.quot();
+c1.rem();
+System.out.println("----------------");
+Calculator c2 = new Calculator(50,12);
+c2.add();
+c2.sub();
+c2.prod();
+c2.quot();
+c2.rem();
+
+}
+}class Circle
+{
+final static float PI = 3.143F;
+double radius;
+
+Circle(double r)
+{
+radius = r;
+}
+
+void dispInfo()
+{
+System.out.println("The radius of the circle is"+radius);
+System.out.println("The area of the circle is"+(PI*radius*radius));
+System.out.println("The circumference of the circle is"+(2*PI*radius));
+}
+}
+class MainCircle
+{
+public static void main(String[] args)
+{
+Circle c1 = new Circle(203.22);
+Circle c2 = new Circle(23.22);
+c1.dispInfo();
+System.out.println("------------------");
+c2.dispInfo();
+}
+}class Circle
+{
+final static double Pi = 3.143;
+double radius;
+Circle(double radius)
+{
+this.radius = radius;
+}
+void circleInfo()
+{
+System.out.println("The radius of the circle is "+radius);
+System.out.println("The area of the circle is "+Pi*radius*radius);
+System.out.println("The circumference of the circle is "+2*Pi*radius);
+}
+}
+class MainCircle1
+{
+public static void main(String [] ar)
+{
+Circle c1 = new Circle(7.8);
+Circle c2 = new Circle(3.9);
+c1.circleInfo();
+c2.circleInfo();
+}
+}class Engine
+{
+String type;
+int cc;
+int noOfCyn;
+
+Engine(String type , int cc , int noOfCyn)
+{
+this.type = type;
+this.cc = cc;
+this.noOfCyn = noOfCyn;
+}
+
+void engineDetails()
+{
+System.out.println("The type is"+this.type);
+System.out.println("The cc is"+this.cc);
+System.out.println("The number of cylinders is"+this.noOfCyn);
+}
+}
+
+class Car
+{
+String brand;
+String color;
+int price;
+Engine engine;
+
+Car(String brand , String color , int price , Engine engine)
+{
+this.brand = brand ; 
+this.color = color;
+this.price = price;
+this.engine = engine;
+}
+
+void carDetails()
+{
+System.out.println("The brand is"+this.brand);
+System.out.println("The color is"+this.color);
+System.out.println("The price is"+this.price);
+}
+}
+class MainClass
+{
+public static void main(String[] args)
+{
+Engine e = new Engine("petrol" , 5000 , 4);
+Car c = new Car("audi" , "black" , 111234 , e);
+c.carDetails();
+c.engine.engineDetails();
+}
+}class Student
+{
+int sid; 
+String name;
+Course course;
+
+Student(int sid , String name , Course course)
+{
+this.sid = sid;
+this.name = name;
+this.course = course;
+}
+void studentInfo()
+{
+System.out.println("Ihe id is"+sid);
+System.out.println("THe name is"+name);
+course.courseInfo();
+}
+}
+
+class Course
+{
+int id;
+String cname;
+double fees;
+
+Course(int id , String cname , double fees)
+{
+this.id = id;
+this.cname = cname;
+this.fees = fees;
+}
+
+void courseInfo()
+{
+System.out.println("The id is"+id);
+System.out.println("The course name is"+cname);
+System.out.println("The course fees is"+fees);
+}
+}
+
+
+class MainClass1
+{
+public static void main(String[] ar)
+{
+Course c = new Course(1 , "Java" , 30000);
+Student s1 = new Student(123 , "Prajju" , c );
+s1.studentInfo();
+}
+}class Room
+{
+void displayRoom()
+{
+System.out.println("Room is in the House");
+}
+}
+
+class House
+{
+Room r;
+House()
+{
+r = new Room();
+}
+void live()
+{
+r.displayRoom();
+System.out.println("House has a beautiful room");
+}
+}
+class MainClass2
+{
+public static void main(String[] args)
+{
+House h1 = new House();
+House h2 = new House();
+House h3 = new House();
+
+h1.live();
+h2.live();
+h3.live();
+}
+}class Room
+{
+void roomInfo()
+{
+System.out.println("Room Object Created");
+}
+}
+class House
+{
+Room room;
+House()
+{
+room = new Room();
+}
+void houseInfo()
+{
+room.roomInfo();
+System.out.println("House Object created");
+}
+}
+class MainClass3
+{
+public static void main(String[] args)
+{
+House h1 = new House();
+House h2 = new House();
+House h3 = new House();
+
+
+
+h1.houseInfo();
+h2.houseInfo();
+h3.houseInfo();
+h2 = null;
+
+}
+}class Catalogue
+{
+int id;
+String name;
+String book;
+
+Catalogue(int id , String name , String book)
+{
+this.id = id;
+this.name = name;
+this.book = book;
+}
+
+void catalogueInfo()
+{
+System.out.println("The id of the catalogue is"+id);
+System.out.println("The name of the catalogue is"+name);
+System.out.println("The book of the catalogue is"+book);
+}
+}
+
+class Library
+{
+int number;
+String section;
+Catalogue catalogue;
+Library(int number , String section , Catalogue catalogue)
+{
+this.number = number;
+this.section = section;
+this.catalogue = catalogue;
+}
+void libraryInfo()
+{
+System.out.println("The library number is"+number);
+System.out.println("The section is"+section);
+catalogue.catalogueInfo();
+}
+}
+
+class MainClass4
+{
+public static void main(String[] args)
+{
+Catalogue c1 = new Catalogue(1 , "abc" , "qwe");
+Library l1 = new Library(2 , "a2" , c1);
+Library l2 = new Library(3 , "a3" , c1);
+l1.libraryInfo();
+l2.libraryInfo();
+}
+}import java.util.Scanner;
+class Mainclock
+{
+public static void main(String [] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the hour and minute");
+double hour = sc.nextDouble();
+double min = sc.nextDouble();
+double hangle = hour*30 + min*0.5;
+double mangle = min*6;
+double angle = hangle-mangle;
+if (angle<0)
+ angle=angle*-1;
+if (angle>180)
+ angle = 360-angle;
+System.out.println("Least angle between the hr  : "+hour+"and the min is "+min+" is: "+angle);
+
+
+
+}
+}class MainCustProd
+{
+public static void main(String[] args)
+{
+System.out.println("Main method started");
+Customer c1 = new Customer(123,"Ramesh",9876543210L);
+Customer c2 = new Customer(124,"Rakesh",9876532110L);
+Product p1 = new Product(321,"Mobile",10000);
+Product p2 = new Product(322,"Laptop",200000);
+p1.prodInfo();
+p2.prodInfo();
+c1.custInfo();
+c2.custInfo();
+System.out.println("Main method ends");
+}
+}
+class Customer
+{
+int cid;
+String cname;
+long phone;
+Customer(int cid , String cname , long phone)
+{
+this.cid = cid;
+this.cname = cname;
+this.phone = phone;
+}
+void custInfo()
+{
+System.out.println("The customer details are");
+System.out.println("The id of the customer is "+cid);
+System.out.println("The name of the customer is "+cname);
+System.out.println("The phone number of the customer is "+phone);
+}
+}
+class Product
+{
+int pid;
+String pname;
+int price;
+Product(int pid , String pname , int price)
+{
+this.pid = pid;
+this.pname = pname;
+this.price = price;
+}
+void prodInfo()
+{
+System.out.println("The product details are");
+System.out.println("The id of the Product is "+pid);
+System.out.println("The name of the Product is "+pname);
+System.out.println("The price of the product is "+price);
+}
+}class Employee
+{
+int eid;
+String name;
+int salary;
+
+ Employee(int eid , String name , int salary)
+  {
+     this.eid = eid;
+     this.name = name;
+     this.salary = salary;	
+  }
+
+ void employeeInfo()
+  {
+     System.out.println("The id is " +eid);
+     System.out.println("The name is " +name);
+     System.out.println("The salary is " +salary);
+     System.out.println("---------------------------");
+  }
+}
+class MainEmployee
+{
+public static void main(String[] args)
+{
+System.out.println("Main Method Started");
+Employee e1 = new Employee(123 , "Prajwal" , 1000000);
+Employee e2 = new Employee(124 , "Ramesh" , 2300);
+Employee e3 = new Employee(125 , "Suresh" , 5000);
+e1.employeeInfo();
+e2.employeeInfo();
+e3.employeeInfo();
+}
+}
+
+class Employee
+{
+ int id;
+ String name;
+ double salary;
+
+   Employee(int id , String name, double salary)
+   {
+    this.id = id;
+    this.name = name;
+    this.salary = salary;
+   }
+   Employee(int id , double salary, String name)
+   {
+    this.id = id;
+    this.name = name;
+    this.salary = salary;
+   }
+   Employee(String name, int id, double salary)
+   {
+    this.id = id;
+    this.name = name;
+    this.salary = salary;
+   }
+   Employee(double salary , String name , int id)
+   {
+    this.id = id;
+    this.name = name;
+    this.salary = salary;
+   }
+      Employee(double salary , int id , String name)
+   {
+    this.id = id;
+    this.name = name;
+    this.salary = salary;
+   }
+    
+      Employee(String name , double salary , int id)
+   {
+    this.id = id;
+    this.name = name;
+    this.salary = salary;
+   }
+      Employee()
+   {
+        
+   }
+
+void employeeInfo()
+{
+System.out.println("id is"+id);
+System.out.println("Name is"+name);
+System.out.println("salary is"+salary);
+}
+}
+
+
+class MainEmployee1
+{
+public static void main(String[] args)
+{
+Employee e1 = new Employee(1 , "Prajju" , 1234.90);
+e1.employeeInfo();
+
+Employee e2 = new Employee(2 , 234567.78 ,"Prajwal");
+Employee e3 = new Employee();
+}
+}class Ex
+{
+static void display(double x)
+{
+System.out.println("X value is "+x);
+}
+static void execute(byte num)
+{
+System.out.println("num is "+num);
+}
+public static void main(String[] args)
+{
+display(3943543.32455);
+display(40.3434f);
+display(34567l);
+display(324567);
+short x = 234;
+display(x);
+byte y = 23;
+display(y);
+display('A');
+
+
+byte a =+ 23;
+execute(a);
+short b = 234 ; 
+execute((byte)b);
+execute((byte)304);
+execute((byte)12345);
+execute((byte)1223.32f);
+execute((byte)123456.98765);
+execute((byte)'A');
+
+}
+
+}class Catalogue
+{
+int id;
+String name;
+String book;
+
+Catalogue(int id , String name , String book)
+{
+this.id = id;
+this.name = name;
+this.book = book;
+}
+
+void catalogueInfo()
+{
+System.out.println("The id of the catalogue is"+id);
+System.out.println("The name of the catalogue is"+name);
+System.out.println("The book of the catalogue is"+book);
+}
+}
+
+class Library
+{
+int number;
+String section;
+Catalogue catalogue;
+Library(int number , String section , Catalogue catalogue)
+{
+this.number = number;
+this.section = section;
+this.catalogue = catalogue;
+}
+void libraryInfo()
+{
+System.out.println("The library number is"+number);
+System.out.println("The section is"+section);
+catalogue.catalogueInfo();
+}
+}
+
+class MainClass4
+{
+public static void main(String[] args)
+{
+Catalogue c1 = new Catalogue(1 , "abc" , "qwe");
+Library l1 = new Library(2 , "a2" , c1);
+Library l1 = new Library(3 , "a3" , c1);
+}
+}class Node
+{
+int data;
+Node next;
+
+Node(int data)
+{
+this.data = data;
+}
+}
+
+class MainNode
+{
+public static void main(String[] args)
+{
+Node n1 = new Node(23);
+Node n2 = new Node(43);
+Node n3 = new Node(54);
+Node n4 = new Node(75);
+
+Node head = n1;
+n1.next = n2;
+n2.next = n3;
+n3.next = n4;
+n4.next = new Node(32);
+
+Node temp = head;
+while(temp !=null)
+{
+System.out.println(temp.data);
+temp = temp.next;
+}
+}
+}class MainOperation
+{
+public static void main(String[] args)
+{
+Operation op = new Operation();
+op.n = 2896;
+
+System.out.println("No of digits "+op.count());
+System.out.println("Sum of digits "+op.sum());
+System.out.println("Product of digits "+op.prod());
+System.out.println("Average of digits "+op.avg());
+System.out.println("Big digit is "+op.big());
+System.out.println("Small digits is "+op.small());
+}
+}
+class Operation
+{
+int n;
+int count()
+{
+int count=0,temp=n;
+do{
+count = count+1;
+temp = temp/10;
+}while(temp!=0);
+return count;
+}
+int sum()
+{
+int sum = 0,temp = n;
+while(temp!=0)
+{
+int d = temp%10;
+sum = sum+d;
+temp = temp/10;
+}
+return sum;
+}
+int prod()
+{
+int prod=1,temp = n;
+
+do{
+int d = temp % 10;
+prod = prod * d;
+temp = temp/10;
+}while(temp!=0);
+return prod;
+}
+double avg()
+{
+return (double)sum()/count();
+}
+int big()
+{
+int big = -9,temp = n;
+do{
+int d = temp %10;
+if(d>big)
+big = d;
+temp = temp/10;
+}while(temp!=0);
+return big;
+}
+int small()
+{
+int small = 9,temp=n;
+do{
+int d = temp%10;
+if(d<small)
+small = d;
+temp = temp/10;
+}while(temp!=0);
+return small;
+}
+}class Person
+{
+String name;
+int age;
+
+Person(String name , int age)
+{
+this.name = name;
+this.age = age;
+System.out.println("name"+name);
+System.out.println("age"+age);
+
+}
+}
+
+class Employee extends Person
+{
+int eid;
+String dept;
+double salary;
+Employee(String name , int age , int eid , String dept , double salary)
+{
+super(name , age);
+this.eid = eid;
+this.dept = dept;
+this.salary = salary;
+System.out.println("eid"+eid);
+System.out.println("dept"+dept);
+System.out.println("salary"+salary);
+
+
+}
+}
+
+class MainPerson
+{
+public static void main(String[] args)
+{
+System.out.println("MMS");
+Employee e1 = new Employee("Prajwal" , 22 , 1 , "AIML" , 89000);
+}
+}class Piller
+{
+void display(int a , char ch)
+{
+System.out.println(a+","+ch);
+}
+void display(char ch , int a)
+{
+System.out.println(ch+","+a);
+}
+}
+
+class MainPiller
+{
+public static void main(String[] args)
+{
+Piller p1 = new Piller();
+p1.display(2,'A');
+p1.display('A',2);
+//p1.display(2,2); Compile time error
+//p1.display('A','a');Ambiguos Statement
+}
+}class Rectangle
+{
+double length;
+double breadth;
+
+  Rectangle(double l , double b)
+{
+length = l;
+breadth = b;
+}
+	void displayInfo()
+	 {
+		System.out.println("The length of the rectangle is "+length);
+		System.out.println("The breadth of the rectangle is "+breadth);
+		System.out.println("The area of the rectangle is "+(length*breadth));
+		System.out.println("The perimeter of the rectangle is "+(2*(length+breadth)));
+	 }
+}
+class MainRectangle
+{
+public static void main(String[] r)
+{
+Rectangle r1 = new Rectangle(10.2,20.2);
+Rectangle r2 = new Rectangle(50.3,203.2);
+r1.displayInfo();
+System.out.println("-------------------------");
+r2.displayInfo();
+}
+}class MainRunner
+{
+public static void main(String[] args)
+ {
+System.out.println("Welcome to DCL");
+ }
+}class Pen
+{
+
+}
+class Book
+{
+Book()
+{
+System.out.println("Book Object created");
+System.out.println("");
+}
+}
+class Bag
+{
+Bag(String name)
+{
+System.out.println("Bag object created");
+System.out.println("The name of the bag is"+name);
+}
+}
+class MainRunner2
+{
+public static void main(String[] args)
+{
+Book b1 = new Book();
+Bag b2 = new Bag("HP");
+Pen p1 = new Pen();
+}
+}class  MainStudent
+{
+  public static void main(String[] args)
+{
+	Student.clgcode = 143;
+	Student s1 = new Student();
+	s1.studentname = "Ramesh";
+	s1.studentid = 1;
+	s1.percentage = 80.82;
+	Student s2 = new Student();
+	s2.studentname = "Suresh";
+	s2.studentid = 2;
+	s2.percentage = 83.82;
+	Student s3 = new Student();
+	s3.studentname = "Rajesh";
+	s3.studentid = 3;
+	s3.percentage = 90.82;
+	s1.studentInfo();
+	s2.studentInfo();
+	s3.studentInfo();
+}
+}
+class Student
+{
+static int clgcode;
+String studentname;
+int studentid;
+double percentage;
+void studentInfo()
+{
+System.out.println(clgcode+","+studentname+","+studentid+","+percentage);
+}
+}class Student
+{
+String name;
+int id;
+int age;
+Student(String n , int sid , int sage)
+{
+name = n;
+id = sid;
+age = sage;
+}
+
+void studInfo()
+{
+System.out.println("The student details are as follows");
+System.out.println("The name of the student is "+name);
+System.out.println("The id of the student is "+id);
+System.out.println("The age of the student is "+age);
+}
+}
+class MainStudent1
+{
+public static void main(String[] a)
+{
+Student s1 = new Student("Prajwal",1,20);
+Student s2 = new Student("Ramesh",2,21);
+Student s3 = new Student("Suresh",3,40);
+
+System.out.println("The first student details are as follows");
+s1.studInfo();
+System.out.println("----------------------------");
+System.out.println("The second student details are as follows");
+s2.studInfo();
+System.out.println("----------------------------");
+System.out.println("The third student details are as follows");
+s3.studInfo();
+System.out.println("----------------------------");
+
+}
+}class Student
+{
+int sid;
+String name ;
+double fees ;
+
+Student()
+{
+System.out.println("Student object created");
+}
+Student(int sid)
+{
+this();
+this.sid = sid;
+}
+Student(int sid , String name)
+{
+this(sid);
+this.name = name;
+}
+Student(int sid , String name , double fees)
+{
+this(sid , name);
+this.fees = fees;
+}
+void Student()
+{
+System.out.println("id is"+sid);
+System.out.println("Student name is "+name);
+System.out.println("Student fees is" +fees);
+}
+
+}
+
+class MainStudent2
+{
+public static void main(String [] args)
+{
+Student s1 = new Student();
+Student s2 = new Student(123);
+Student s3 = new Student(124 , "Prajju");
+Student s4 = new Student(125 , "Rajesh" , 8098.3);
+s1.Student();
+s2.Student();
+s3.Student();
+s4.Student();
+}
+}import java.util.Scanner;
+class Marks
+{
+public static void main(String[] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the marks:");
+int m1 = sc.nextInt();
+int m2 = sc.nextInt();
+int m3 = sc.nextInt();
+int m4 = sc.nextInt();
+System.out.println("Enter the marks:");
+if((m1<0||m1>100) || (m2<0 || m2>100) || (m3<0 || m3>100) || (m4<0) || (m4>100))
+System.out.println("Marks invalid");
+else if
+System.out.println("");
+
+
+// for sub1
+
+if((m1>=90 && m1<=100))
+System.out.println("Distinction");
+else if((m1>=60 && m1<90))
+System.out.println("First class");
+else if((m1>=40 && m1<60))
+System.out.println("Second class");
+else if((m1>=35 && m1<40))
+System.out.println("Just pass");
+else 
+System.out.println("Fail");
+
+// for sub2
+
+if((m2>=90 && m2<=100))
+System.out.println("Distinction");
+else if((m2>=60 && m2<90))
+System.out.println("First class");
+else if((m2>=40 && m2<60))
+System.out.println("Second class");
+else if((m2>=35 && m2<40))
+System.out.println("Just pass");
+else 
+System.out.println("Fail");
+
+// for sub3
+
+if((m3>=90 && m3<=100))
+System.out.println("Distinction");
+else if((m3>=60 && m3<90))
+System.out.println("First class");
+else if((m3>=40 && m3<60))
+System.out.println("Second class");
+else if((m3>=35 && m3<40))
+System.out.println("Just pass");
+else 
+System.out.println("Fail");
+
+//for sub4
+
+if((m4>=90 && m4<=100))
+System.out.println("Distinction");
+else if((m4>=60 && m4<90))
+System.out.println("First class");
+else if((m4>=40 && m4<60))
+System.out.println("Second class");
+else if((m4>=35 && m4<40))
+System.out.println("Just pass");
+else 
+System.out.println("Fail");
+
+
+
+
+
+}
+}import java.util.Scanner;
+class Middle
+{
+public static void main(String [] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter three number");
+int a = sc.nextInt();
+int b= sc.nextInt();
+int c= sc.nextInt();
+if(a>b && a<c || a<c && a>b)
+System.out.println(a+" is the middle");
+else if(b>a && b<c || b<c && b>a)
+System.out.println(b+" is the middle");
+else if(c>a && c<b || c<a && c>b)
+System.out.println(c+" is the middle");
+else
+System.out.println("Enter differnet numbers");
+}
+}class Mobile
+{
+public static void main(String[] arg)
+{
+Battery b = new Battery();
+System.out.println("The capacity of the battery in this mobile is " + b.capacity);
+}
+}
+class Battery
+{
+int capacity = 5000;
+}ÿimport java.util.Scanner;
+class Month{
+public static void main(String[] args){
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the month no:");
+int m = sc.nextInt();
+switch(m){
+case 1:
+case 3:
+case 5 :
+case 7:
+case 8:
+case 10:
+case 12 :System.out.println("31 Days");break;
+case 4:
+case 6:
+case 9:
+case 11:System.out.println("30 Days");break;
+case 2:System.out.println("28 or 29 days");break;
+default:System.out.println("Unexpected Value"+m);break;
+
+
+}
+}}import java.util.Scanner;
+class Monthno
+{
+public static void main(String [] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the value");
+int n = sc.nextInt();
+if(n==1)
+System.out.println("Jan");
+else if(n==2)
+System.out.println("Feb");
+else if(n==3)
+System.out.println("March");
+else if(n==4)
+System.out.println("April");
+else if(n==5)
+System.out.println("May");
+else if(n==6)
+System.out.println("Jun");
+else if(n==7)
+System.out.println("July");
+else if(n==8)
+System.out.println("August");
+else if(n==9)
+System.out.println("September");
+else if(n==10)
+System.out.println("October");
+else if(n==11)
+System.out.println("November");
+else if(n==12)
+System.out.println("December");
+else
+System.out.println("Invalid");
+}
+}
+
+
+class Number1
+{
+public static void main(String [] args)
+{
+Scanner sc = new Scanner(System.in);
+do{
+System.out.println("1.Check for Prime");
+System.out.println("2.Odd or even");
+System.out.println("3.Sum of digits of number");
+System.out.println("4.Exit");
+int choice = sc.nextInt();
+switch(choice)
+{
+case 1:
+System.out.println("Enter a number");
+int n = sc.nextInt();
+boolean result = isPrime(n);
+System.out.println("Given number is Prime?"+result);
+break;
+case 2:
+System.out.println("Enter a number");
+int n = sc.nextInt();
+int res = oddOrEven(n);
+System.out.println("Given no is " +res);
+case 3:
+System.out.println("Enter the number:");
+int n = sc.nextInt();
+int result = sumOfDigits(n);
+System.out.println("Given no is " +result);
+case 4:
+return;
+default:
+System.out.println("Invalid choice")
+}
+}while(true);
+}
+static boolean isPrime(int n)
+{
+for(int i=2;i<=n/2;i++)
+{
+if(n % i==0)
+{
+return false;
+}
+}
+return true;
+}
+static void oddOrEven(int n)
+{
+if(n%2==0)
+System.out.println("The number is even");
+else
+System.out.println("The number is odd");
+}
+static void sumOfDigits(int n)
+{
+int n = sc.nextInt();
+int sum = 0;
+while(n! = 0)
+{
+int d = n%10;
+}
+{
+
+}
+import java.util.Scanner;
+class NumberMenu
+{
+public static void main(String[] args)
+{
+Scanner sc = new Scanner(System.in);
+do{
+System.out.println("1.Prime or not");
+System.out.println("2.Odd or even");
+System.out.println("3.Sum of the digits of the number");
+System.out.println("4.Exit");
+int choice = sc.nextInt();
+
+switch(choice)
+{
+case 1:System.out.println("Enter the number");
+int n = sc.nextInt();
+boolean result = isPrime(n);
+System.out.println("The given no is Prime?" +result);
+break;
+case 2:System.out.println("Enter the number:");
+int n1 = sc.nextInt();
+String res = oddOrEven(n1);
+System.out.println("The given number is " +res);
+break;
+case 3:System.out.println("Enter the number");
+int n2 = sc.nextInt();
+int sum = sumOfDigits(n2);
+System.out.println("THe sum of digits of the number is"+sum);
+break;
+case 4:
+return;
+}
+}while(true);
+}
+static boolean isPrime(int n)
+{
+//Scanner sc = new Scanner(System.in);//
+//System.out.println("Enter the number");//
+//n = sc.nextInt();//
+for(int i=2;i<=n;i++)
+{
+if(n%i==0)
+{
+return false;
+}
+}
+return true;
+}
+static String oddOrEven(int n)
+{
+//Scanner sc = new Scanner(System.in);
+//System.out.println("Enter the number");
+//n = sc.nextInt();
+for(int i=1;i<=n;i++)
+{
+if(n%2 == 0)
+{
+return "even";
+}
+}
+return "odd";
+}
+
+static int sumOfDigits(int n)
+{
+//Scanner sc = new Scanner(System.in);
+//System.out.println("Enter the number");
+//n = sc.nextInt();
+int sum = 0;
+while(n!=0)
+{
+sum = sum + (n%10);
+n = n/10;
+}
+return sum;
+}
+}import java.util.Scanner;
+class NumberMenu1
+{
+public static void main(String [] args)
+{
+Scanner sc = new Scanner(System.in);
+do{
+System.out.println("1.Check whether the number is perfect number or not");
+System.out.println("2.To find the power of a number");
+System.out.println("3.Reverse of a number");
+System.out.println("4.Exit");
+int choice = sc.nextInt();
+switch(choice)
+{
+case 1:System.out.println("Enter the number");
+ int n= sc.nextInt();
+ String result = isPerfect(n);
+System.out.println("The given number is" + result);
+break;
+case 2:System.out.println("Enter the number");;
+int b = sc.nextInt();
+int e = sc.nextInt();
+int power= power(b,e);
+System.out.println("The power of a number is"+power);
+break;
+case 3:System.out.println("Enter the number");
+int n2 = sc.nextInt();
+int rev	= reverse(n2);
+System.out.println("The reverse of a number is" +rev);
+break;
+case 4:return;
+default:
+System.out.println("Invalid choice");
+}
+}while(true);
+}
+static String isPerfect(int n)
+{
+int sum = 0;
+for(int i=1;i<=n/2;i++)
+{
+if(n%i == 0)
+{
+sum = sum +i;
+}
+if(sum == n)
+{
+return "perfect number";
+}
+}
+return "not an perfect number";
+}
+static int power(int base , int exp)
+{
+int result = 1;
+for(int i =1;i<=exp;i++)
+{
+result = result * base;
+}
+return result;
+}
+static int reverse(int n)
+{
+int reverse = 0;
+while(n != 0)
+{
+int d = n %10;
+reverse = reverse * 10 +d;
+n = n/10;
+}
+return reverse;
+}
+}import java.util.Scanner;
+class OctalToDecimal
+{
+public static void main(String[] args)
+{
+System.out.println("Enter the number");
+getOctalToDecimal();
+}
+
+static void getOctalToDecimal()
+{
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int dec = 0;
+ int count = 0;
+while(n != 0)
+{
+int rem = n%10;
+dec = dec+rem*getPow(8 , count++);
+n = n/10;
+}
+System.out.println(dec);
+}
+
+static int getPow(int base , int count)
+{
+int power = 1;
+for(int i = 1;i<=count;i++)
+{
+power = power * base; 
+}
+return power;
+}
+}
+import java.util.Scanner;
+class Pallindrome
+{
+public static void main(String [] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the number");
+int n = sc.nextInt();
+boolean rs = isPallindrome(n);
+if (rs)
+System.out.println(n+"is a pallindrome");
+else
+System.out.println(n+"is not a pallindrome");
+}
+static boolean isPallindrome(int x)
+{
+int rev = 0 , t = x;
+do{
+int d = x % 10;
+rev = rev * 10 + d;
+x = x /10;
+}while(x!=0);
+return rev == t;
+}
+}
+class Pen
+{
+public static void main(String[] args)
+{
+PenDetails p1 = new PenDetails();
+p1.cname = "Artline";
+p1.price = 20.50;
+p1.color = "black";
+PenDetails p2 = new PenDetails();
+p2.cname = "Camlin";
+p2.price = 25.30;
+p2.color = "blue";
+System.out.println("Artline info");
+System.out.println(p1.cname);
+System.out.println(p1.price);
+System.out.println(p1.color);
+System.out.println();
+System.out.println("Camlin info");
+System.out.println(p2.cname);
+System.out.println(p2.price);
+System.out.println(p2.color);
+}
+}
+class PenDetails
+{
+String cname;
+double price;
+String color;
+}class Percentage{
+public static void main(String[] args){
+System.out.println("Student Name:Prajwal H P");
+System.out.println("10th percentage:89.44%");
+System.out.println("12th percentage:92.16%");
+System.out.println("BE percentage:86%");
+}
+}class Personal Details{
+public static void main(String[] args)
+{
+System.out.println("First name:Prajwal");
+System.out.println("Last name: H P");
+System.out.println("Father Name:PrakashBabu");
+System.out.println("Mother Name:Mangalamma");
+System.out.println("Contact:9353449354");
+}
+}
+class Personal{
+public static void main(String[] args)
+{
+System.out.println("First name:Prajwal");
+System.out.println("Last name: H P");
+System.out.println("Father Name:PrakashBabu");
+System.out.println("Mother Name:Mangalamma");
+System.out.println("Contact:9353449354");
+}
+}
+class PersonalDetails{
+public static void main(String[] args)
+{
+System.out.println("First name:Prajwal");
+System.out.println("Last name: H P");
+System.out.println("Father Name:PrakashBabu");
+System.out.println("Mother Name:Mangalamma");
+System.out.println("Contact:9353449354");
+}
+}
+class Piller
+{
+void display(int a , char ch)
+{
+System.out.println(a+','+ch);
+}
+void display(char ch , int a)
+{
+System.out.println(ch+","+a);
+}
+}
+
+class MainPiller
+{
+public static void main(String[] args)
+{
+Piller p1 = new Piller();
+p1.display(2,"A");
+p1.display("A",2);
+}
+}import java.util.Scanner;
+class Pone{
+public static void main(String[] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the number");
+int n = sc.nextInt();
+if(n>0)
+System.out.println("The number "+n+"is positive");
+else
+System.out.println("The number "+n+"is negative");
+}
+}class Prime{
+public static void main(String [] args)
+{
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+int count = 2;
+for(int i = 1;i<=n/2 ; i++)
+{
+if ( n%i == 0)
+count++;
+}
+if (count == 2)
+{
+System.out.println(n+"is a prime number");
+}
+else
+{
+System.out.println(n+"is not a prime number");
+}
+}
+}class Program1 
+{
+public static void main(String[] args)
+{
+System.out.println("Hello World!!!" );
+}
+}class Qualification 
+{
+public static void main(String[] args)
+{
+System.out.println("Name:Prajwal H P");
+System.out.println("Qualification:Pursuing Bachelor of Engineering (B.Tech) in SJCIT");
+}}class Rectangle
+{
+public static void main(String [] args)
+{
+float length = 5.5f;
+float width = 7.8f;
+float area;
+area = length*width;
+System.out.println("Area of the rectangle is"+area);
+}
+
+}import java.util.Scanner;
+class Rectangle2
+{
+public static void main(String[] args)
+{
+System.out.println("Enter the length of the rectangle");
+System.out.println("Enter the breadthof the rectangle");
+Scanner kb = new Scanner(System.in);
+double length = kb.nextDouble();
+double breadth = kb.nextDouble();
+double area = length*breadth;
+double perimeter = 2*(length+breadth);
+System.out.println("Area is" +area);
+System.out.println("Perimeter is"+perimeter);
+}
+}class Rectangleinfo
+{
+double length;
+double breadth;
+void rectangleinfo()
+{
+System.out.println("THe length of the rectangle is" +length);
+System.out.println("The breadth of the rectangle is "+breadth);
+double area = length * breadth;
+double circumference = 2*length*breadth;
+System.out.println("The area of the rectangle is"+area);
+System.out.println("The circumference of the rectangle is"+circumference);
+System.out.println("--------------------------");
+}
+}
+class Rectangle4
+{
+public static void main(String[] args)
+{
+Rectangleinfo r1 = new Rectangleinfo();
+r1.length = 5;
+r1.breadth = 2.5;
+Rectangleinfo r2 = new Rectangleinfo();
+r2.length = 10;
+r2.breadth = 20;
+Rectangleinfo r3 = new Rectangleinfo();
+r3.length = 50;
+r4.breadth = 200;
+
+}
+}class Rectangleinfo
+{
+double length;
+double breadth;
+void rectangleInfo()
+{
+System.out.println("The length of the rectangle is" +length);
+System.out.println("The breadth of the rectangle is "+breadth);
+double area = length * breadth;
+double perimeter = 2*(length+breadth);
+System.out.println("The area of the rectangle is"+area);
+System.out.println("The perimeter of the rectangle is"+perimeter);
+System.out.println("--------------------------");
+}
+}
+class Rectangle4
+{
+public static void main(String[] args)
+{
+Rectangleinfo r1 = new Rectangleinfo();
+r1.length = 5;
+r1.breadth = 2.5;
+Rectangleinfo r2 = new Rectangleinfo();
+r2.length = 10;
+r2.breadth = 20;
+Rectangleinfo r3 = new Rectangleinfo();
+r3.length = 50;
+r3.breadth = 200;
+r1.rectangleInfo();
+r2.rectangleInfo();
+r3.rectangleInfo();
+
+}
+}import java.util.Scanner;
+class ReverseDigits
+{
+public static void main(String [] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the number");
+int n = sc.nextInt();
+int result = getReverse(n);
+System.out.println("The reverse of the number is " +result);
+
+}
+
+static int getReverse(int n)
+{
+int reverse = 0;
+while(n!= 0)
+{
+int d = n%10;
+reverse = reverse * 10 + d;
+n = n/10;
+}
+return reverse;
+}
+}import java.util.Scanner;
+class Samethree
+{
+public static void main(String [] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the integers");
+int a=sc.nextInt();
+int b=sc.nextInt();
+int c=sc.nextInt();
+if(a==b && a==c)
+System.out.println(a+","+b+","+c+ "are same");
+else
+System.out.println("Not same");
+}
+}
+import java.util.Scanner;
+class Sanju
+{
+public static void main(String [] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter  number");
+int n = sc.nextInt();
+if(n%3==0 && n%5==0)
+System.out.println("Sanju weds Geetha");
+else if (n%5==0)
+System.out.println("Geetha");
+else if(n%3==0)
+System.out.println("Sanju");
+else 
+System.out.println("Break up");
+
+
+}}
+
+import java.util.Scanner;
+class Scholarship
+{
+public static void main(String[] args)
+{
+int percentage;
+int income;
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the percentage");
+percentage = sc.nextInt();
+System.out.println("Enter the annual income");
+income = sc.nextInt();
+if(income<200000 && percentage >= 90)
+System.out.println("Can apply the scholarship");
+else
+System.out.println("Cannot apply for scholarship");
+}}class SimpleIntrest
+{
+public static void main(String [] args)
+{
+double principle,time,rate;
+principle = 10000;
+time = 6;
+rate = 0.5;
+double SI=(principle*rate*time)/100;
+System.out.println("Simple Intrest of the given amount is "+SI);
+}
+}class SingleLinkedList1
+{
+class Node
+{
+int data;
+Node next;
+Node(int data)
+{
+this.data = data;
+}
+}
+Node head;   
+void add(int data)   // add the nodes to the last
+{
+if(head == null)
+head = new Node(data);
+else
+{
+Node temp=head;
+while(temp.next != null)
+{
+temp = temp.next;
+}
+temp.next = new Node(data);
+}
+}
+void addFirst(int data)
+{
+Node n = new Node(data);
+n.next = head;
+head = n;
+}
+public void display()
+{
+Node temp = head;
+while(temp != null)
+{
+System.out.print(temp.data);
+if(temp.next != null)
+System.out.print("---->");
+temp = temp.next;
+}
+System.out.println();
+}
+class SingleLinkedList
+{
+public static void main(String[] args)
+{
+SingleLinkedList1 s1 = new SingleLinkedList1();
+s1.add(25);
+s1.add(5);
+s1.add(34);
+s1.add(45);
+
+s1.display();
+
+ s1.addFirst(39);
+s1.addFirst(98);
+
+s1.display();
+}
+} 
+}import java.util.Scanner;
+class Smallthree
+{
+public static void main(String[] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the three numbers:");
+int a=sc.nextInt();
+int b=sc.nextInt();
+int c=sc.nextInt();
+if(a<b && a<c)
+System.out.println(a+" is smallest");
+else if (b<c)
+System.out.println(b+" is smallest");
+else
+System.out.println(c+"is smallest");
+
+}
+}class Square
+{
+public static void main(String [] args)
+{
+int a=10;
+double area;
+area= a*a;
+System.out.println("area of the square is "+area);
+}
+}class SquareInfo
+{
+double side;
+void squareInfo()
+{
+System.out.println("The side of the square is"+side);
+double area = side*side;
+System.out.println("The area of the square is"+area);
+double perimeter = 4*side;
+System.out.println("The perimeter of the square is"+perimeter);
+System.out.println("--------------------------------------");
+}
+}
+class Square1
+{
+public static void main(String [] args)
+{
+SquareInfo s1 = new SquareInfo();
+s1.side = 5;
+SquareInfo s2 = new SquareInfo();
+s2.side = 10;
+SquareInfo s3 = new SquareInfo();
+s3.side = 50;
+s1.squareInfo();
+s2.squareInfo();
+s3.squareInfo();
+}
+}import java.util.Scanner;
+class Strong
+{
+public static void main(String[] arfs)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the number");
+int n = sc.nextInt();
+boolean rs = isStrong(n);
+if (rs)
+System.out.println(n+"is a strong");
+else
+System.out.println(n+"is not a strong");
+}
+static boolean isStrong(int x)
+{
+int sum =0,t = x;
+do{
+int d = x%10;
+sum = sum + isFact(d);
+x = x/10;
+}while(x!=0);
+return sum == t;
+}
+static int isFact(int y)
+{
+int fact = 1;
+while(y>1){
+fact = fact*y;
+y--;
+}
+return fact;
+}
+
+}class Student1
+{
+ public static void main(String [] args)
+ {
+  String name = studentDetails("ram");
+  System.out.println(name);
+}
+public static String studentDetails(String name)
+{
+return name;
+}
+}
+class StudentInfo
+{
+int id;
+String name;
+int age;
+String gender;
+void studentInfo()
+{
+System.out.println("The Student details are as follows");
+System.out.println("The studentid is "+id);
+System.out.println("The student name is "+name);
+System.out.println("The student age is" +age);
+System.out.println("The gender of the student is "+gender);
+System.out.println("-----------------------------");
+}
+}
+class Student2
+{
+public static void main(String[] args)
+{
+StudentInfo s1 = new StudentInfo();
+s1.id = 1;
+s1.name = "Prajwal";
+s1.age = 22;
+s1.gender = "Male";
+StudentInfo s2 = new StudentInfo();
+s2.id = 2;
+s2.name = "Harshith";
+s2.age = 22;
+s2.gender = "Female";
+StudentInfo s3 = new StudentInfo();
+s3.id = 3;
+s3.name = "Supreeth";
+s3.age = 22;
+s3.gender = "Male";
+s1.studentInfo();
+s2.studentInfo();
+s3.studentInfo();
+}
+}
+
+import java.util.Scanner;
+class ThreeDig
+{
+public static void main(String [] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter 3 digit number");
+int n = sc.nextInt();
+if(n>99 && n<1000 || n<-99 && n>-1000)
+System.out.println(n+" is a three digit");
+else
+System.out.println(n+" is a  not three digit");
+
+}
+}import java.util.Scanner;
+class Triangle
+{
+public static void main(String[] args)
+ {
+ Scanner sc = new Scanner(System.in);
+ double area =0;
+ for(int i = 1 ;i<=3;i++)
+  {
+System.out.println("Enter the base and height") ;
+int base = sc.nextInt();
+int height = sc.nextInt();
+area = area + areaOfTriangle(base,height);
+}
+System.out.println("Area of triangle is "+(area/3));
+
+
+}
+public static double areaOfTriangle(int base, int height)
+{
+double area = 0.5*base*height;
+return area;
+}
+}import java.util.Scanner;
+class Vote{
+public static void main(String [] args){
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the age ");
+double age = sc.nextDouble();
+
+if(age<18)
+System.out.println("Not eligible to vote");
+else
+System.out.println("Eligible to vote");
+}}import java.util.Scanner;
+class Vowel{
+public static void main(String[] args){
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the Alphabets");
+char alpha = sc.next().charAt(0);
+switch(alpha){
+case 'A':
+case 'E':
+case'I':
+case'O':
+case'a':
+case'e':
+case'i':
+case'o':
+case'u':
+case'U':System.out.println("Vowel");break;
+default:System.out.println("Not a vowel");
+}
+}
+}import java.util.Scanner;
+class Zero{
+public static void main(String[] args)
+{
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter the number");
+int n = sc.nextInt();
+if(n==0)
+System.out.println("The number "+n+"is zero");
+else
+System.out.println("The number "+n+"is non zero");
+}
+}
